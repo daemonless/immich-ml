@@ -159,10 +159,11 @@ LABEL org.opencontainers.image.title="Immich Machine Learning" \
       io.daemonless.packages="${PACKAGES}"
 
 # Install runtime dependencies
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y ${PACKAGES} && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite
 
 # Copy virtual environment from builder (root-owned, world-readable)
 COPY --from=builder /opt/venv /opt/venv
