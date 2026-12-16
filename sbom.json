@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T11:37:42Z",
+  "generated": "2026-12-16T22:07:22Z",
   "image": "immich-ml",
   "tags": {
     "beta": {
@@ -3167,9 +3167,9 @@
       }
     },
     "latest": {
-      "app_version": "v3.4.2",
+      "app_version": "v3.4.3",
       "arch": "amd64",
-      "generated": "2026-12-16T11:36:05Z",
+      "generated": "2026-12-16T22:05:43Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5845,7 +5845,7 @@
           {
             "name": "immich-ml",
             "purl": "",
-            "version": "3.4.2"
+            "version": "3.4.3"
           },
           {
             "name": "immich_model",
@@ -5905,7 +5905,7 @@
           {
             "name": "markdown-it-py",
             "purl": "",
-            "version": "4.3.0"
+            "version": "4.4.0"
           },
           {
             "name": "markupsafe",
