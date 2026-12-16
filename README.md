@@ -18,12 +18,36 @@ Machine learning service for Immich — handles facial recognition, image classi
 | **Source** | [https://github.com/immich-app/immich](https://github.com/immich-app/immich) |
 | **Website** | [https://immich.app/](https://immich.app/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+This image is part of the [Immich Stack](https://daemonless.io/images/immich).
+
+### Low-power / CPU-only hosts
+
+On weak or CPU-only machines, model loading can be slow and the worker may
+time out during startup (repeated healthy/unhealthy cycles). Raise the
+timeout and pin the numeric libraries to a single thread to avoid thrashing:
+
+```yaml
+environment:
+  MACHINE_LEARNING_WORKERS: "1"
+  MACHINE_LEARNING_WORKER_TIMEOUT: "300"
+  MACHINE_LEARNING_MODEL_INTER_OP_THREADS: "1"
+  MACHINE_LEARNING_MODEL_INTRA_OP_THREADS: "1"
+  MACHINE_LEARNING_REQUEST_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
+```
+
+### Persistent volumes
+
+Mount both `/config` and `/cache` as **persistent volumes**. The one-time
+recursive chown is skipped on later starts via a `/config/.chown_done`
+marker — without a persistent `/config`, the marker is lost and the chown
+re-runs every start, so `SKIP_CHOWN=true` only takes effect once `/config`
+persists the marker.
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -130,6 +154,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Immich Machine Learning** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install immich-ml
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -188,34 +220,10 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 |------|----------|-------------|
 | `3003` | TCP | ML API |
 
-This image is part of the [Immich Stack](https://daemonless.io/images/immich).
-
-### Low-power / CPU-only hosts
-
-On weak or CPU-only machines, model loading can be slow and the worker may
-time out during startup (repeated healthy/unhealthy cycles). Raise the
-timeout and pin the numeric libraries to a single thread to avoid thrashing:
-
-```yaml
-environment:
-  MACHINE_LEARNING_WORKERS: "1"
-  MACHINE_LEARNING_WORKER_TIMEOUT: "300"
-  MACHINE_LEARNING_MODEL_INTER_OP_THREADS: "1"
-  MACHINE_LEARNING_MODEL_INTRA_OP_THREADS: "1"
-  MACHINE_LEARNING_REQUEST_THREADS: "1"
-  OMP_NUM_THREADS: "1"
-  OPENBLAS_NUM_THREADS: "1"
-  MKL_NUM_THREADS: "1"
-```
-
-### Persistent volumes
-
-Mount both `/config` and `/cache` as **persistent volumes**. The one-time
-recursive chown is skipped on later starts via a `/config/.chown_done`
-marker — without a persistent `/config`, the marker is lost and the chown
-re-runs every start, so `SKIP_CHOWN=true` only takes effect once `/config`
-persists the marker.
-
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
