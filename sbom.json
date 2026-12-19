@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T22:07:22Z",
+  "generated": "2026-12-19T09:46:04Z",
   "image": "immich-ml",
   "tags": {
     "beta": {
@@ -3167,9 +3167,9 @@
       }
     },
     "latest": {
-      "app_version": "v3.4.3",
+      "app_version": "v4.0.0",
       "arch": "amd64",
-      "generated": "2026-12-16T22:05:43Z",
+      "generated": "2026-12-19T09:42:27Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3586,7 +3586,7 @@
               "MIT"
             ],
             "name": "gdal",
-            "version": "3.13.3_4"
+            "version": "3.13.4"
           },
           {
             "licenses": [
@@ -3714,7 +3714,7 @@
               "LGPL20+"
             ],
             "name": "gstreamer1",
-            "version": "1.28.10"
+            "version": "1.28.10_1"
           },
           {
             "licenses": [
@@ -4046,7 +4046,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -4076,7 +4076,7 @@
               "APACHE20"
             ],
             "name": "libglvnd",
-            "version": "1.7.0"
+            "version": "1.7.1"
           },
           {
             "licenses": [
@@ -4112,7 +4112,7 @@
               "GPLv3+"
             ],
             "name": "libimagequant",
-            "version": "4.4.1_8"
+            "version": "4.4.1_9"
           },
           {
             "licenses": [
@@ -4199,7 +4199,7 @@
               "LGPL20"
             ],
             "name": "librsvg2-rust",
-            "version": "2.63.4_1"
+            "version": "2.63.4_2"
           },
           {
             "licenses": [
@@ -4733,14 +4733,14 @@
               "MIT"
             ],
             "name": "py312-filelock",
-            "version": "4.2.12"
+            "version": "4.4.2"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "py312-flatbuffers",
-            "version": "25.12.19_4"
+            "version": "26.12.11"
           },
           {
             "licenses": [
@@ -4768,7 +4768,7 @@
               "MIT"
             ],
             "name": "py312-gdal",
-            "version": "3.13.3_1"
+            "version": "3.13.4"
           },
           {
             "licenses": [
@@ -4803,7 +4803,7 @@
               "APACHE20"
             ],
             "name": "py312-hf-xet",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -4824,7 +4824,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-httpcore2",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "licenses": [
@@ -4838,7 +4838,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-httpx2",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "licenses": [
@@ -4859,7 +4859,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-idna",
-            "version": "3.21"
+            "version": "3.22"
           },
           {
             "licenses": [
@@ -5008,7 +5008,7 @@
               "APACHE20"
             ],
             "name": "py312-orjson",
-            "version": "3.11.9_4"
+            "version": "3.11.9_5"
           },
           {
             "licenses": [
@@ -5058,14 +5058,14 @@
               "MIT"
             ],
             "name": "py312-pydantic-core",
-            "version": "2.50.5"
+            "version": "2.50.5_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-pydantic-settings",
-            "version": "2.16.3_1"
+            "version": "2.16.4"
           },
           {
             "licenses": [
@@ -5135,7 +5135,7 @@
               "APACHE20"
             ],
             "name": "py312-safetensors",
-            "version": "0.8.0_4"
+            "version": "0.8.0_5"
           },
           {
             "licenses": [
@@ -5226,7 +5226,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-tifffile",
-            "version": "2026.11.26"
+            "version": "2026.12.12"
           },
           {
             "licenses": [
@@ -5240,7 +5240,7 @@
               "APACHE20"
             ],
             "name": "py312-tokenizers",
-            "version": "0.23.3_1"
+            "version": "0.23.3_2"
           },
           {
             "licenses": [
@@ -5298,7 +5298,7 @@
               "APACHE20"
             ],
             "name": "py312-uvloop",
-            "version": "0.23.0"
+            "version": "0.24.0"
           },
           {
             "licenses": [
@@ -5620,7 +5620,7 @@
           {
             "name": "albucore",
             "purl": "",
-            "version": "0.3.16"
+            "version": "0.3.17"
           },
           {
             "name": "albumentations",
@@ -5730,12 +5730,12 @@
           {
             "name": "filelock",
             "purl": "",
-            "version": "4.2.12"
+            "version": "4.4.2"
           },
           {
             "name": "flatbuffers",
             "purl": "",
-            "version": "25.12.19"
+            "version": "26.12.11"
           },
           {
             "name": "fonttools",
@@ -5760,7 +5760,7 @@
           {
             "name": "gdal",
             "purl": "",
-            "version": "3.13.3"
+            "version": "3.13.4"
           },
           {
             "name": "gmpy2",
@@ -5800,7 +5800,7 @@
           {
             "name": "httpcore2",
             "purl": "",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "name": "httptools",
@@ -5815,7 +5815,7 @@
           {
             "name": "httpx2",
             "purl": "",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "name": "huggingface-hub",
@@ -5845,7 +5845,7 @@
           {
             "name": "immich-ml",
             "purl": "",
-            "version": "3.4.3"
+            "version": "4.0.0"
           },
           {
             "name": "immich_model",
@@ -6070,7 +6070,7 @@
           {
             "name": "pydantic-settings",
             "purl": "",
-            "version": "2.16.3"
+            "version": "2.16.4"
           },
           {
             "name": "pydantic_core",
@@ -6220,7 +6220,7 @@
           {
             "name": "tifffile",
             "purl": "",
-            "version": "2026.11.26"
+            "version": "2026.12.12"
           },
           {
             "name": "tkinter",
@@ -6285,7 +6285,7 @@
           {
             "name": "uvloop",
             "purl": "",
-            "version": "0.23.0"
+            "version": "0.24.0"
           },
           {
             "name": "wcwidth",
