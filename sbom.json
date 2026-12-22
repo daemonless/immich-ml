@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T09:46:04Z",
+  "generated": "2026-12-22T08:22:35Z",
   "image": "immich-ml",
   "tags": {
     "beta": {
@@ -3167,9 +3167,9 @@
       }
     },
     "latest": {
-      "app_version": "v4.0.0",
+      "app_version": "v4.0.1",
       "arch": "amd64",
-      "generated": "2026-12-19T09:42:27Z",
+      "generated": "2026-12-22T08:20:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4091,7 +4091,7 @@
               "LGPL21+"
             ],
             "name": "libgphoto2",
-            "version": "2.5.33"
+            "version": "2.5.33_1"
           },
           {
             "licenses": [
@@ -4171,7 +4171,7 @@
               "MIT"
             ],
             "name": "libpciaccess",
-            "version": "0.19"
+            "version": "0.19.1"
           },
           {
             "licenses": [
@@ -4513,7 +4513,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -5128,7 +5128,7 @@
               "MIT"
             ],
             "name": "py312-pyyaml",
-            "version": "6.0.4"
+            "version": "6.0.5"
           },
           {
             "licenses": [
@@ -5248,7 +5248,7 @@
               "MIT"
             ],
             "name": "py312-tqdm",
-            "version": "4.70.1_1"
+            "version": "4.70.2"
           },
           {
             "licenses": [
@@ -5290,7 +5290,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-uvicorn",
-            "version": "0.56.0"
+            "version": "0.57.0"
           },
           {
             "licenses": [
@@ -5845,7 +5845,7 @@
           {
             "name": "immich-ml",
             "purl": "",
-            "version": "4.0.0"
+            "version": "4.0.1"
           },
           {
             "name": "immich_model",
@@ -6125,7 +6125,7 @@
           {
             "name": "pyyaml",
             "purl": "",
-            "version": "6.0.4"
+            "version": "6.0.5"
           },
           {
             "name": "rapidocr",
@@ -6245,7 +6245,7 @@
           {
             "name": "tqdm",
             "purl": "",
-            "version": "4.70.1"
+            "version": "4.70.2"
           },
           {
             "name": "truststore",
@@ -6280,7 +6280,7 @@
           {
             "name": "uvicorn",
             "purl": "",
-            "version": "0.56.0"
+            "version": "0.57.0"
           },
           {
             "name": "uvloop",
