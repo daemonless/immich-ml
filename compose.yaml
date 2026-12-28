@@ -12,6 +12,7 @@ x-daemonless:
   mlock: false
   upstream_binary: true
   appjail: true
+  web_port: false
   notes: |
     This image is part of the [Immich Stack](https://daemonless.io/images/immich).
 
