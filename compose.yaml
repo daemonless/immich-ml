@@ -3,7 +3,7 @@ name: immich-ml
 x-daemonless:
   title: "Immich Machine Learning"
   icon: ":material-brain:"
-  category: "Photos & Media"
+  category: "Media & Photos"
   description: "Machine learning service for Immich — handles facial recognition, image classification, and semantic search using ONNX models."
   upstream_url: "https://github.com/immich-app/immich"
   web_url: "https://immich.app/"
